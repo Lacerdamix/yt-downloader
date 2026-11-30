@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YT Downloader",
+  "version": "2.0",
+  "description": "Baixa vídeo (todas as resoluções), áudio, playlists e legendas do YouTube usando o yt-dlp instalado no Mac.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtv5ECGdLoglTRi7Qiz7jGATVlsUPaWfp9XjY5fWfs1pdRxnEZ882EbbgWLJ5X1tlPvPMp5vtyyRsgZxT57/f17Ay1rzw/7F4yT/HuTaxJrgXHDAeXN/AfgICP1sSryRH7vkfIDnjw9YNkO+J+GtO2z/T4JO2ss1HqFiXR/PFYLBlz09dVf+1jDSIcOkGoDH6pXuC86lcAASd+ReA5W3yFC17r74qjTo9OoD+Z6dP7Q5KKPto814Ng76LC/IY6kWMD6iEZKvc7ctU7438WXVNK//p48aGvvb92JZ+ANL9iAac8d0aRSJjuRC87DsIZEaoPDjWEX1L0iSWYDIJiuWZYwIDAQAB",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["nativeMessaging", "activeTab", "notifications", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Baixar vídeo/áudio", "default_icon": "icons/32.png", "default_popup": "popup.html" },
+  "content_scripts": [{ "matches": ["https://www.youtube.com/*"], "js": ["ui.js", "content.js"] }]
+}

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 2,
+  "name": "YT Downloader",
+  "version": "2.0",
+  "description": "Baixa vídeo (todas as resoluções), áudio, playlists e legendas do YouTube usando o yt-dlp instalado no Mac.",
+  "browser_specific_settings": { "gecko": { "id": "ytdl@local", "strict_min_version": "91.0" } },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["nativeMessaging", "activeTab", "notifications", "storage"],
+  "background": { "scripts": ["background.js"] },
+  "browser_action": { "default_title": "Baixar vídeo/áudio", "default_icon": "icons/32.png", "default_popup": "popup.html" },
+  "content_scripts": [{ "matches": ["https://www.youtube.com/*"], "js": ["ui.js", "content.js"] }]
+}

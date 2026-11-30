@@ -1,29 +1,6 @@
 <!doctype html>
 <meta charset="utf-8">
-<style>
-  body { font: 14px system-ui; width: 340px; margin: 0; padding: 14px; color: #1b1b1b; }
-  .head { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
-  .head img { width: 32px; height: 32px; }
-  #title { font-weight: 600; line-height: 1.25; max-height: 2.5em; overflow: hidden; }
-  #msg { color: #555; margin: 6px 0; }
-  .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
-  .tabs label { flex: 1; text-align: center; padding: 7px; border: 1px solid #bbb; border-radius: 8px; cursor: pointer; }
-  .tabs input { display: none; }
-  .tabs label:has(input:checked) { background: #e62117; border-color: #e62117; color: #fff; font-weight: 600; }
-  label.f { display: block; font-size: 12px; color: #555; margin-bottom: 4px; }
-  select, button#go { width: 100%; padding: 8px; font-size: 14px; border-radius: 8px; box-sizing: border-box; }
-  button#go { margin-top: 12px; background: #e62117; color: #fff; border: 0; font-weight: 600; cursor: pointer; }
-  button#go:disabled { background: #aaa; cursor: default; }
-</style>
-<div class="head"><img src="icon.svg" alt=""><div id="title">YT Downloader</div></div>
-<div id="msg">Carregando formatos…</div>
-<div id="form" hidden>
-  <div class="tabs">
-    <label><input type="radio" name="kind" value="video" checked>🎬 Vídeo</label>
-    <label><input type="radio" name="kind" value="audio">🎵 Só áudio</label>
-  </div>
-  <label class="f" id="lbl" for="opt"></label>
-  <select id="opt"></select>
-  <button id="go">Baixar</button>
-</div>
+<style>body { margin: 14px; width: 360px; }</style>
+<div id="app"></div>
+<script src="ui.js"></script>
 <script src="popup.js"></script>
